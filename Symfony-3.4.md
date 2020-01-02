@@ -1,3 +1,6 @@
+Quick Start
+===========
+
 Installation
 ------------
 
