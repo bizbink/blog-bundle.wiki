@@ -24,7 +24,7 @@ Modify `composer.json` to have git repository and package.
         }
     ],
     "require": {
-        "bizbink/blog-bundle": "dev-master"
+        "bizbink/blog-bundle": "^3.4"
     }
 }
 ```
