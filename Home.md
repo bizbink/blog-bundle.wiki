@@ -1,7 +1,7 @@
 BlogBundle
 ==========
 
-A lightweight bundle for simple packed with features designed for Symfony3/4 and stored via Doctrine ORM.
+A lightweight bundle packed with essential blogging features designed for Symfony and stored via Doctrine ORM.
 
 Features
 - Markdown translated to HTML
@@ -19,6 +19,8 @@ in this bundle and available on repository wiki:
 [Read the Documentation for 3.4](https://github.com/bizbink/blog-bundle/wiki/Symfony-3.4)
 
 [Read the Documentation for 4.4](https://github.com/bizbink/blog-bundle/wiki/Symfony-4.4)
+
+[Read the Documentation for 5.4](https://github.com/bizbink/blog-bundle/wiki/Symfony-5.4)
 
 Installation
 ------------
